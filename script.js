@@ -2,7 +2,7 @@ console.log("Portfolio Loaded Successfully");
 
 // Text typing animation
 const texts = [
-    "AI & DS Engineer",
+    // "AI & DS Engineer",
     "Java Developer",
     "Web Developer"
 ];
