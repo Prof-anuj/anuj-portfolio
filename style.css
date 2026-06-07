@@ -64,12 +64,16 @@ body{
 .hero-text h3{
     font-size:24px;
     color:#22d3ee;
+    /* margin-bottom:0; */
+    margin-bottom:5px;
 }
 
 .hero-text h1{
     font-size:52px;
     line-height: 1.1;
-    margin:10px 0;
+    /* margin-top:5px;
+    margin-bottom:10px; */
+    margin:0 0 10px 0;
 }
 
 .hero-text h2{
@@ -412,6 +416,10 @@ body{
     color:#94a3b8;
 }
 
+.footer p{
+    margin:5px 0;
+}
+
 
 /* Text Typing Animation */
 #typing{
@@ -450,7 +458,13 @@ body{
     color:#22d3ee;
 }
 
+
 @media(max-width:768px){
+
+    .hero-image img{
+        width:250px;
+        height:250px;
+    }
 
     .menu-toggle{
         display:block;
@@ -477,6 +491,7 @@ body{
         flex-direction:column-reverse;
         text-align:center;
         gap:40px;
+        padding:100px 8%;
     }
 
     .hero-text h1{
@@ -504,21 +519,25 @@ body{
         grid-template-columns:1fr;
     }
 
-}
+    .buttons{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
 
+    .buttons .btn{
+        width:220px;
+        text-align:center;
+    }
 
+    .btn{
+        margin-right:0;
+    }
 
-@media(max-width:768px){
-
-    .hero-image img{
-        width:250px;
-        height:250px;
+    .social-icons{
+        margin-top:40px;
     }
 
 }
 
-
-/* Footer */
-.footer p{
-    margin:5px 0;
-}
