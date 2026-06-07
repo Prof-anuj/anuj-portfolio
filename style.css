@@ -116,7 +116,8 @@ body{
 .hero-image img{
     width:380px;
     height:380px;
-    object-fit:cover;
+    object-fit: cover;
+    object-position:center 38%;
     border-radius:50%;
     border:5px solid #22d3ee;
     box-shadow:0 0 40px #22d3ee;
@@ -459,6 +460,7 @@ body{
 }
 
 
+/* Mobile Responsive code */
 @media(max-width:768px){
 
     .hero-image img{
